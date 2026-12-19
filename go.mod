@@ -100,14 +100,14 @@ require (
 	github.com/zeebo/xxh3 v1.1.1-0.20260908150653-f7225998cebf
 	go.etcd.io/bbolt v1.5.0
 	goftp.io/server/v2 v2.0.3
-	golang.org/x/crypto v0.59.0
+	golang.org/x/crypto v0.62.0
 	golang.org/x/mobile v0.0.0-20261011034528-197770444867
-	golang.org/x/net v0.63.0
+	golang.org/x/net v0.65.0
 	golang.org/x/oauth2 v0.38.0
 	golang.org/x/sync v0.25.0
-	golang.org/x/sys v0.50.0
-	golang.org/x/term v0.48.0
-	golang.org/x/text v0.44.0
+	golang.org/x/sys v0.51.0
+	golang.org/x/term v0.49.0
+	golang.org/x/text v0.45.0
 	golang.org/x/time v0.16.0
 	google.golang.org/api v0.316.0
 	gopkg.in/natefinch/lumberjack.v2 v2.2.1
